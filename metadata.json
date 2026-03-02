@@ -1,0 +1,7 @@
+{
+  "name": "Sauti - Real-time Translator",
+  "description": "Real-time speech translation and AI conversation app supporting Swahili and English using Gemini Live API.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
